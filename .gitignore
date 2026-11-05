@@ -1,13 +1,5 @@
 node_modules
-.output
-.nitro
-.vinxi
-dist
-screenshots
-artifacts
-.env
-.env.*
-*.log
+.next
 .vercel
-.grok/*
-!.grok/app-env.json
+.env*
+!.env.example
